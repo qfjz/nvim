@@ -673,6 +673,7 @@ function M.komendy()
         { 'enable highlight colors', function()
             require('nvim-highlight-colors').setup()
         end },
+        { 'Pack Update', function() vim.pack.update() end },
         { 'Obsidian/SP wybór pliku sp-*.md', function() require('functions').fzf_md_files(OBS_SP, 0) end },
         { 'scratchpad - nowy plik', function() require('functions').scratchpad() end },
         { 'scratchpad - nowy plik (podaj nazwę)', function() require('functions').new_scratchpad() end },
