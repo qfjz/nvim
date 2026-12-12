@@ -633,6 +633,7 @@ function M.kolory()
     local current_colorscheme = M.get_current_colorscheme()
     local kolory = {
         'bamboo',
+        'catppuccin-latte',
         'everforest',
         'habamax',
         'kanagawa-wave',
